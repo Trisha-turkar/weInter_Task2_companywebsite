@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Courses | TechNova Career Solutions</title>
+
+<link rel="stylesheet" href="courses.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <style>
+        /* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Outfit',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#ff003c;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ff003c;
+}
+
+.nav-btn{
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(135deg,#ff003c,#ff4d6d);
+    padding:14px 28px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-btn:hover{
+    transform:translateY(-4px);
+}
+
+
+/* COURSES  */
+
+.courses{
+    padding: 100px 8% 40px; 
+    background:#0b0b0b;
+}
+
+.course-grid{
+    margin-top: 30px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+
+.course-card{
+    background:#111;
+    border-radius:25px;
+    overflow:hidden;
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.05);
+}
+
+.course-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 35px rgba(255,0,60,.25);
+}
+
+.course-card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.course-card h3{
+    padding:25px 25px 10px;
+    font-size:1.5rem;
+}
+
+.course-card p{
+    padding:0 25px;
+    color:#bdbdbd;
+    line-height:1.8;
+}
+
+.course-card a{
+    display:inline-block;
+    margin:25px;
+    text-decoration:none;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+
+    background:linear-gradient(
+    135deg,
+    #ff003c,
+    #ff4d6d
+    );
+}
+
+/* BENEFITS  */
+
+.benefits{
+    padding: 50px 8%;
+}
+
+.benefit-grid{
+    margin-top: 30px;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.benefit{
+    background:#111;
+    border-radius:25px;
+    text-align:center;
+    padding: 30px 20px;
+    transition:.4s;
+}
+
+.benefit:hover{
+    transform:translateY(-10px);
+}
+
+.benefit i{
+    font-size:50px;
+    color:#ff003c;
+    margin-bottom:20px;
+}
+
+.benefit h3{
+    margin-bottom:15px;
+}
+
+.benefit p{
+    color:#aaa;
+    line-height:1.8;
+}
+
+/* STATS */
+
+.stats{
+    padding: 40px 8%;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.stat{
+    background:#111;
+    text-align:center;
+    padding: 30px;
+    border-radius:20px;
+}
+
+.stat h2{
+    font-size:3rem;
+    color:#ff003c;
+}
+
+.stat p{
+    margin-top:10px;
+    color:#aaa;
+}
+
+/* =========================
+   CTA (SPACING REDUCED)
+========================= */
+
+.cta{
+    padding: 50px 8%;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #120005,
+    #1a1a1a
+    );
+}
+
+.cta h2{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#bdbdbd;
+    margin-bottom:35px;
+}
+
+.cta a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+
+    padding:18px 40px;
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    #ff003c,
+    #ff4d6d
+    );
+}
+
+/*  FOOTER */
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:40px;
+}
+
+footer h3{
+    color:#ff003c;
+    margin-bottom:10px;
+    font-size:1.6rem;
+}
+
+footer p{
+    color:#888;
+}
+
+/*SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff003c;
+    border-radius:10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+
+.hero-content h1{
+    font-size:3.8rem;
+}
+
+.title h2,
+.categories h2,
+.benefits h2{
+    font-size:2.5rem;
+}
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.7rem;
+}
+
+.hero{
+    height:85vh;
+}
+
+.course-grid{
+    grid-template-columns:1fr;
+}
+
+.category-grid{
+    grid-template-columns:1fr;
+}
+
+.benefit-grid{
+    grid-template-columns:1fr;
+}
+
+.cta h2{
+    font-size:2rem;
+}
+}
+
+    </style>
+
+    <nav class="navbar">
+    <div class="logo">
+        Tech<span>Nova</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="#" class="nav-btn">Get Started</a>
+</nav>
+
+<section class="courses">
+    <div class="title">
+        <h2>Featured Courses</h2>
+        <p>Learn from experts and gain practical experience.</p>
+    </div>
+
+    <div class="course-grid">
+        <div class="course-card">
+            <img src="image2.png">
+            <h3>Full Stack Development</h3>
+            <p>HTML, CSS, JavaScript, React & Node.js</p>
+            <a href="#">Enroll Now</a>
+        </div>
+
+        <div class="course-card">
+            <img src="image3.png">
+            <h3>Java Programming</h3>
+            <p>Core Java, JDBC & MySQL</p>
+            <a href="#">Enroll Now</a>
+        </div>
+
+        <div class="course-card">
+            <img src="python.png">
+            <h3>Python Development</h3>
+            <p>Django, APIs & Automation</p>
+            <a href="#">Enroll Now</a>
+        </div>
+
+        <div class="course-card">
+            <img src="ai.png">
+            <h3>Data Analytics</h3>
+            <p>Excel, SQL & Power BI</p>
+            <a href="#">Enroll Now</a>
+        </div>
+
+        <div class="course-card">
+            <img src="ui.png">
+            <h3>UI / UX Design</h3>
+            <p>Figma & Design Systems</p>
+            <a href="#">Enroll Now</a>
+        </div>
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800">
+            <h3>AI & Machine Learning</h3>
+            <p>Modern AI Technologies</p>
+            <a href="#">Enroll Now</a>
+        </div>
+    </div>
+</section>
+
+<section class="benefits">
+    <h2>Why Learn With TechNova?</h2>
+
+    <div class="benefit-grid">
+        <div class="benefit">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Expert Trainers</h3>
+            <p>Learn from experienced industry professionals.</p>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Live Projects</h3>
+            <p>Work on real-world projects and case studies.</p>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-certificate"></i>
+            <h3>Certification</h3>
+            <p>Receive industry-recognized certificates.</p>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-briefcase"></i>
+            <h3>Placement Support</h3>
+            <p>Get interview preparation and job assistance.</p>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat">
+        <h2>5000+</h2>
+        <p>Students</p>
+    </div>
+
+    <div class="stat">
+        <h2>1200+</h2>
+        <p>Placements</p>
+    </div>
+
+    <div class="stat">
+        <h2>50+</h2>
+        <p>Courses</p>
+    </div>
+
+    <div class="stat">
+        <h2>100+</h2>
+        <p>Hiring Partners</p>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Start Your Learning Journey Today</h2>
+    <p>Join thousands of learners building successful careers.</p>
+    <a href="#">Explore All Courses</a>
+</section>
+
+<footer>
+    <h3>TechNova Career Solutions</h3>
+    <p>Learn • Train • Get Hired</p>
+</footer>
+
+</body>
+</html>
